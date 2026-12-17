@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-obsidian: #0A0A0A;
+  --color-surface: #141414;
+  --color-ivory: #F5F5F0;
+  --color-warm-gray: #A1A1AA;
+  --color-champagne: #C8A97E;
+  --color-hairline: #262626;
+}
+
+@layer base {
+  html {
+    background-color: #0A0A0A;
+    color: #F5F5F0;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+    scroll-padding-top: 6rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--imag-font-display, var(--font-serif));
+  }
+}
+
+.imag-site-canvas {
+  --imag-bg: #0A0A0A;
+  --imag-surface: #141414;
+  --imag-text: #F5F5F0;
+  --imag-muted: #A1A1AA;
+  --imag-accent: #C8A97E;
+  --imag-accent-ink: #0A0A0A;
+  --imag-border: #262626;
+  --imag-font-display: "Cormorant Garamond", Georgia, serif;
+  --imag-font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --imag-radius: 0px;
+  --imag-heading-weight: 300;
+  --imag-heading-style: normal;
+  --imag-heading-transform: none;
+  --imag-heading-tracking: -0.01em;
+  --imag-hero-title-size: clamp(2.4rem, 5.2vw, 4.35rem);
+  --imag-section-title-size: clamp(2.15rem, 3.8vw, 3.1rem);
+  --imag-card-shadow: none;
+  background-color: var(--imag-bg);
+  color: var(--imag-text);
+  font-family: var(--imag-font-body);
+  transition: background-color 260ms ease, color 260ms ease;
+}
+
+.imag-site-canvas .imag-display-heading {
+  font-family: var(--imag-font-display);
+  font-weight: var(--imag-heading-weight);
+  font-style: var(--imag-heading-style);
+  text-transform: var(--imag-heading-transform);
+  letter-spacing: var(--imag-heading-tracking);
+}
+
+.imag-editable-outline {
+  outline: 1px dashed transparent;
+  outline-offset: 4px;
+  transition: outline-color 160ms ease, background-color 160ms ease;
+}
+
+.imag-editable-outline:hover {
+  outline-color: rgba(200, 169, 126, 0.72);
+  background-color: rgba(200, 169, 126, 0.06);
+}
+
+.imag-editable-outline:focus {
+  outline: 1.5px solid #C8A97E;
+  background-color: rgba(200, 169, 126, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

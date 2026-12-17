@@ -1,0 +1,6 @@
+{
+  "name": "IMAG — Fotografía y Video Editorial",
+  "description": "Estudio de fotografía y video editorial de lujo para bodas, XV años y sesiones en México y Estados Unidos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

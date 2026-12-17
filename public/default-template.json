@@ -1,0 +1,216 @@
+{
+  "document": {
+    "templateId": "imag-001",
+    "templateName": "IMAG Editorial Clásico",
+    "config": {
+      "studioName": "IMAG",
+      "domain": "imag.com.mx",
+      "tagline": "Fotografía y Video Editorial",
+      "location": "Jalisco, México • Disponible en México y EE. UU.",
+      "email": "hola@imag.com.mx",
+      "whatsappNumber": "523312345678",
+      "whatsappDefaultMessage": "Hola IMAG, me gustaría recibir información y cotizar disponibilidad para mi evento.",
+      "social": {
+        "instagram": "https://instagram.com/imag.mx",
+        "facebook": "https://facebook.com/imag.mx"
+      },
+      "digitalInvitations": {
+        "kicker": "Invitaciones Web Interactivas",
+        "heading": "La primera impresión de tu evento, diseñada como una pieza editorial.",
+        "description": "Complementa tu fotografía y video con una invitación digital interactiva, rápida y elegante para compartir fácilmente con invitados en México y Estados Unidos.",
+        "demoUrl": "https://eventos.imag.com.mx",
+        "whatsappMessage": "Hola IMAG, me interesa cotizar una Invitación Digital Interactiva para mi evento.",
+        "specimen": {
+          "kicker": "Nuestra Boda",
+          "coupleNames": "Sofía & Alejandro",
+          "dateLabel": "14 · Noviembre · 2026",
+          "venueLabel": "Hacienda La Labor · Jalisco, México"
+        }
+      },
+      "hero": {
+        "kicker": "FOTOGRAFÍA Y VIDEO EDITORIAL",
+        "title": "Historias reales, capturadas con luz natural y estética atemporal.",
+        "subtitle": "Bodas, XV Años y sesiones de estudio en México y Estados Unidos.",
+        "imageUrl": "/src/assets/images/hero_boda_atardecer_1796889107922.jpg",
+        "imageAlt": "Pareja recién casada caminando bajo arcos de piedra colonial al atardecer en Jalisco",
+        "primaryCtaLabel": "Cotizar por WhatsApp",
+        "secondaryCtaLabel": "Ver Portafolio"
+      },
+      "portfolioSection": {
+        "kicker": "Archivo seleccionado",
+        "heading": "Portafolio",
+        "description": "Una curaduría de luz natural, momentos genuinos y dirección editorial en cada celebración."
+      },
+      "servicesSection": {
+        "kicker": "Coberturas y producción",
+        "heading": "Servicios diseñados para perdurar",
+        "description": "Cada proyecto se aborda con dirección artística discreta, luz natural y una narrativa visual atemporal."
+      },
+      "contactSection": {
+        "kicker": "Agenda 2026 — 2027",
+        "heading": "¿Tienes una fecha especial en puerta? Platiquemos sobre tu evento.",
+        "description": "Compártenos la fecha, ciudad y el tipo de celebración. Respondemos personalmente con disponibilidad y propuestas a medida.",
+        "ctaLabel": "Cotizar por WhatsApp"
+      },
+      "services": [
+        {
+          "id": "bodas",
+          "number": "01.",
+          "title": "Bodas",
+          "description": "Cobertura documental y editorial de fotografía y video.",
+          "detail": "Preparativos, ceremonia, sesión de pareja y recepción con entrega en galería privada.",
+          "whatsappMessage": "Hola IMAG, me gustaría consultar disponibilidad y paquetes para cobertura de Boda."
+        },
+        {
+          "id": "xv-anos",
+          "number": "02.",
+          "title": "XV Años",
+          "description": "Sesiones previas, cobertura de evento y video cinematográfico.",
+          "detail": "Dirección de arte en locación o estudio, cobertura completa y película resumen.",
+          "whatsappMessage": "Hola IMAG, me gustaría consultar disponibilidad y paquetes para XV Años."
+        },
+        {
+          "id": "editorial",
+          "number": "03.",
+          "title": "Sesiones de Estudio y Editorial",
+          "description": "Retratos con iluminación cuidada y acabado natural.",
+          "detail": "Retrato personal, pareja, moda y marca con dirección estética minimalista.",
+          "whatsappMessage": "Hola IMAG, me gustaría consultar disponibilidad para una Sesión de Estudio o Editorial."
+        },
+        {
+          "id": "destino",
+          "number": "04.",
+          "title": "Cobertura de Destino",
+          "description": "Disponibilidad para viajar a cualquier punto de México y EE. UU.",
+          "detail": "Logística ágil para bodas y sesiones en playas, haciendas y ciudades de Norteamérica.",
+          "whatsappMessage": "Hola IMAG, planeamos un evento de destino y nos gustaría consultar disponibilidad."
+        }
+      ],
+      "portfolio": [
+        {
+          "id": "boda-01",
+          "title": "Sofía & Alejandro",
+          "category": "Bodas",
+          "location": "Hacienda La Labor, Jalisco",
+          "year": "2026",
+          "imageUrl": "/src/assets/images/hero_boda_atardecer_1796889107922.jpg",
+          "layout": "wide",
+          "edition": "color",
+          "objectPosition": "62% center"
+        },
+        {
+          "id": "xv-01",
+          "title": "Isabella — Alta Costura",
+          "category": "XV Años",
+          "location": "Centro Histórico, Guadalajara",
+          "year": "2026",
+          "imageUrl": "/src/assets/images/xv_alta_costura_1796889108932.jpg",
+          "layout": "tall",
+          "edition": "color",
+          "objectPosition": "center 22%"
+        },
+        {
+          "id": "editorial-01",
+          "title": "Retrato en Claroscuro",
+          "category": "Editorial",
+          "location": "Estudio IMAG, Jalisco",
+          "year": "2026",
+          "imageUrl": "/src/assets/images/editorial_estudio_retrato_1796889111927.jpg",
+          "layout": "tall",
+          "edition": "color",
+          "objectPosition": "center 18%"
+        },
+        {
+          "id": "boda-02",
+          "title": "Valeria & Mateo",
+          "category": "Bodas",
+          "location": "Noche de Velas, Zapopan",
+          "year": "2026",
+          "imageUrl": "/src/assets/images/boda_recepcion_velas_1796889108688.jpg",
+          "layout": "standard",
+          "edition": "color",
+          "objectPosition": "center 35%"
+        },
+        {
+          "id": "editorial-02",
+          "title": "Arquitectura y Silencio",
+          "category": "Editorial",
+          "location": "San Miguel de Allende",
+          "year": "2026",
+          "imageUrl": "/src/assets/images/editorial_arquitectura_pareja_1796889111804.jpg",
+          "layout": "wide",
+          "edition": "color",
+          "objectPosition": "center 28%"
+        },
+        {
+          "id": "xv-02",
+          "title": "Renata — Jardín de Olivos",
+          "category": "XV Años",
+          "location": "Ajijic, Ribera de Chapala",
+          "year": "2026",
+          "imageUrl": "/src/assets/images/xv_sesion_jardin_1796889111063.jpg",
+          "layout": "standard",
+          "edition": "color",
+          "objectPosition": "65% 25%"
+        },
+        {
+          "id": "boda-03",
+          "title": "Camila & Diego — Edición Monocromo",
+          "category": "Bodas",
+          "location": "Tequila, Jalisco",
+          "year": "2025",
+          "imageUrl": "/src/assets/images/boda_recepcion_velas_1796889108688.jpg",
+          "layout": "standard",
+          "edition": "monochrome",
+          "objectPosition": "48% 30%"
+        },
+        {
+          "id": "xv-03",
+          "title": "Mariana — Estudio de Luz",
+          "category": "XV Años",
+          "location": "Guadalajara, Jalisco",
+          "year": "2025",
+          "imageUrl": "/src/assets/images/xv_alta_costura_1796889108932.jpg",
+          "layout": "tall",
+          "edition": "monochrome",
+          "objectPosition": "45% 18%"
+        },
+        {
+          "id": "editorial-03",
+          "title": "Forma y Sombra — Serie B&N",
+          "category": "Editorial",
+          "location": "Los Ángeles, EE. UU.",
+          "year": "2025",
+          "imageUrl": "/src/assets/images/editorial_arquitectura_pareja_1796889111804.jpg",
+          "layout": "wide",
+          "edition": "monochrome",
+          "objectPosition": "50% 22%"
+        }
+      ]
+    },
+    "theme": {
+      "id": "obsidiana-champana",
+      "name": "Obsidiana & Champaña",
+      "mode": "dark",
+      "bg": "#0A0A0A",
+      "surface": "#141414",
+      "text": "#F5F5F0",
+      "muted": "#A1A1AA",
+      "accent": "#C8A97E",
+      "accentInk": "#0A0A0A",
+      "border": "#262626",
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Plus Jakarta Sans",
+      "heroLayout": "left",
+      "gridStyle": "asymmetric",
+      "radius": "sharp"
+    },
+    "sections": {
+      "portfolio": true,
+      "services": true,
+      "invitations": true,
+      "floatingWhatsApp": true
+    }
+  },
+  "savedAt": "2026-12-11T04:28:48.902Z"
+}
